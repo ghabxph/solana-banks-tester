@@ -1,0 +1,47 @@
+{
+  "name": "@ghabxph/solana-banks-tester",
+  "version": "0.1.0",
+  "description": "Boilerplate TypeScript package and CLI for Solana banks testing.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "solana-banks-tester": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:watch": "tsc -w -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "start": "node dist/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghabxph/solana-banks-tester.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ghabxph/solana-banks-tester/issues"
+  },
+  "homepage": "https://github.com/ghabxph/solana-banks-tester#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "typescript": "^5.5.0"
+  }
+}
+

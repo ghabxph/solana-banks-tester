@@ -1,0 +1,10 @@
+{
+    "pubkey": "FqGg2Y1FNxMiGd51Q6UETixQWkF5fB92MysbYogRJb3P",
+    "account": {
+        "lamports": 1000000000,
+        "data": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+        "owner": "11111111111111111111111111111111",
+        "executable": false,
+        "rentEpoch": 300
+    }
+}

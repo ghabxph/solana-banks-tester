@@ -1,0 +1,22 @@
+[package]
+name = "solana-banks-tester"
+version = "0.1.0"
+edition = "2021"
+authors = ["ghabxph"]
+description = "A comprehensive Solana banks client testing tool for instruction execution"
+resolver = "2"
+
+[dependencies]
+solana-client = "2.0.13"
+solana-program-test = "2.0.13"
+solana-sdk = "2.0.13"
+serde_json = "1.0.128"
+num-bigint = "0.4.3"
+num-traits = "0.2.15"
+serde = "1.0.210"
+spl-token = "6.0.0"
+base64 = "0.22.1"
+anyhow = "1.0.100"
+clap = "4.5.48"
+tokio = "1.47.1"
+

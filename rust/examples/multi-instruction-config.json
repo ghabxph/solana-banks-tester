@@ -1,0 +1,44 @@
+{
+    "instructions": [
+        {
+            "programId": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+            "accounts": [
+                {
+                    "pubkey": "FqGg2Y1FNxMiGd51Q6UETixQWkF5fB92MysbYogRJb3P",
+                    "isSigner": true,
+                    "isWritable": true
+                },
+                {
+                    "pubkey": "EZiUb6ydWpR3ciizBTJ1J36KCqLyPKVjh4yZEJbs5Uno",
+                    "isSigner": false,
+                    "isWritable": true
+                }
+            ],
+            "data": "Zmlyc3RJbnN0cnVjdGlvbkRhdGE="
+        },
+        {
+            "programId": "So11111111111111111111111111111111111111112",
+            "accounts": [
+                {
+                    "pubkey": "EZiUb6ydWpR3ciizBTJ1J36KCqLyPKVjh4yZEJbs5Uno",
+                    "isSigner": false,
+                    "isWritable": true
+                },
+                {
+                    "pubkey": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                    "isSigner": false,
+                    "isWritable": false
+                }
+            ],
+            "data": "c2Vjb25kSW5zdHJ1Y3Rpb25EYXRh"
+        }
+    ],
+    "account_paths": {
+        "FqGg2Y1FNxMiGd51Q6UETixQWkF5fB92MysbYogRJb3P": "/home/gabriel/files/projects/hawksight/hf-sdk/rust-tools/examples/sample-account1.json",
+        "EZiUb6ydWpR3ciizBTJ1J36KCqLyPKVjh4yZEJbs5Uno": "/home/gabriel/files/projects/hawksight/hf-sdk/rust-tools/examples/sample-account2.json"
+    },
+    "programs": {
+        "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo": "meteora_dlmm_program",
+        "So11111111111111111111111111111111111111112": "system_program"
+    }
+}
